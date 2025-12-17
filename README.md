@@ -9,7 +9,7 @@
 
 I am a motivated cloud computing learner currently enrolled in the **AWS Restart Program**, where I am gaining hands-on experience with core AWS services, cloud fundamentals, and real-world IT scenarios. My goal is to start a career as a **Cloud Practitioner / Cloud Support Associate** and continue growing into advanced cloud roles.
 
-I have a previous experience in SQL/PL/SQL, B.I, Configuration,System Development, SUpport and Clinical Data Management.
+*I have a previous experience in SQL/PL/SQL, B.I, Configuration,System Development, SUpport and Clinical Data Management.
 
 ---
 
