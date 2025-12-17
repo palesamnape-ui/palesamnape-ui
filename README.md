@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Palesa Mapaseka Nape!
+# 👋 Hi, I'm Palesa !
 
 🎓 **AWS Restart Program Learner | Aspiring AWS Cloud Practitioner**
 ☁️ Passionate about cloud computing, infrastructure, and building secure, scalable solutions on AWS.
